@@ -8,6 +8,7 @@ import '../../../core/l10n/l10n_extension.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/app_logo.dart';
 import '../../../core/widgets/fade_slide_in.dart';
+import '../../auth/presentation/providers/auth_providers.dart';
 
 class SplashPage extends ConsumerStatefulWidget {
   const SplashPage({super.key});
@@ -27,7 +28,14 @@ class _SplashPageState extends ConsumerState<SplashPage> {
 
   void _continue() {
     if (!mounted) return;
-    context.go('/fields');
+    final session = ref.read(sessionProvider);
+    if (!session.onboardingComplete) {
+      context.go('/language');
+    } else if (!session.isAuthenticated) {
+      context.go('/sign-in');
+    } else {
+      context.go('/fields');
+    }
   }
 
   @override
