@@ -1,0 +1,49 @@
+# Command Code
+.commandcode/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.swp
+.atom/
+.history
+.svn/
+.swiftpm/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+**/doc/api/
+coverage/
+app.*.symbols
+app.*.map.json
+.widget_preview/
+
+# Generated localization
+lib/l10n/generated/
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+*.jks
+*.keystore
+
+# Environment / secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+
+# Deploy tooling
+node_modules/
