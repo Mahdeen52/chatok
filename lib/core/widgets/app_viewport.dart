@@ -63,22 +63,6 @@ class AppViewport extends StatelessWidget {
                   ),
                 ),
               ),
-              Positioned(
-                bottom: 16,
-                left: 0,
-                right: 0,
-                child: Center(
-                  child: Text(
-                    'chatok  ·  aethermind 2026',
-                    style: TextStyle(
-                      fontSize: 10,
-                      letterSpacing: 1.6,
-                      fontWeight: FontWeight.w500,
-                      color: Colors.white.withValues(alpha: 0.34),
-                    ),
-                  ),
-                ),
-              ),
             ],
           ),
         );

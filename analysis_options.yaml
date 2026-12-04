@@ -10,6 +10,11 @@
 include: package:flutter_lints/flutter.yaml
 
 analyzer:
+  errors:
+    # Flutter 3.50 moved the Material library into package:material_ui.
+    # flutter/material.dart and flutter_localizations still emit deprecation
+    # notices while the ecosystem (and generated localizations) migrate.
+    deprecated_member_use: ignore
   exclude:
     - build/**
     - android/**
